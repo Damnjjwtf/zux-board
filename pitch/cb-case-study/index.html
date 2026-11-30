@@ -4,87 +4,86 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="color-scheme" content="light dark" />
-<link rel="icon" href="data:," />
+<link rel="icon" href="../../assets/jj-logo.png" />
 <title>Culinary Backstreets — Turning Traveler Insights Into Ads · A Case Study by JJ James</title>
 <meta name="description" content="An independent food tour company got an embedded growth engineer, a listening-first process, and an ad system its own small team can run. A case study by JJ James." />
 <meta property="og:title" content="Culinary Backstreets: Turning Traveler Insights Into Ads" />
 <meta property="og:description" content="A broad brief became a concrete campaign idea and creative a small business can review, test, and run itself. Case study by JJ James." />
 <meta property="og:type" content="article" />
 <meta property="og:image" content="https://zux-board.onrender.com/pitch/cb-case-study/images/mission-is-possible.jpg" />
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&family=Roboto+Mono:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
   :root{
-    --cream:#FAF5EF;
-    --cream-2:#F3EBDF;
-    --ink:#332B24;
-    --burgundy:#781D2B;
-    --burgundy-deep:#5E1621;
-    --taupe:#6B5D4F;
-    --line:#DDD0BE;
-    --card:#FFFDF9;
-    --band-text:#FAF5EF;
-    --band-muted:#E8CFC4;
+    --paper:#F7F7F3;
+    --ink:#11110F;
+    --muted:#6E6A5E;
+    --signal:#F5CF30;
+    --spark:#D63A12;
+    --line:#E3DFD2;
+    --card:#FFFFFF;
+    --tint:#F4ECCE;
   }
   @media (prefers-color-scheme: dark){
     :root{
-      --cream:#211B16;
-      --cream-2:#2A221B;
-      --ink:#EFE6D8;
-      --burgundy:#E4A49B;
-      --burgundy-deep:#3A1219;
-      --taupe:#B8A88F;
-      --line:#453A2E;
-      --card:#2A221B;
-      --band-text:#FAF5EF;
-      --band-muted:#E8CFC4;
+      --paper:#11110F;
+      --ink:#F5F5EF;
+      --muted:#A8A294;
+      --spark:#FF7A52;
+      --line:#33302A;
+      --card:#1C1B18;
+      --tint:#F5CF30;
     }
   }
   *{box-sizing:border-box}
   body{
     margin:0;
-    background:var(--cream);
+    background:var(--paper);
     color:var(--ink);
-    font-family:'Roboto',-apple-system,'Segoe UI',Arial,sans-serif;
+    font-family:'Quicksand',-apple-system,'Segoe UI',Arial,sans-serif;
     font-size:18px;
     line-height:1.65;
     -webkit-font-smoothing:antialiased;
   }
   p,li{text-wrap:pretty}
   h1,h2,h3{text-wrap:balance;line-height:1.2;margin:0}
-  a{color:var(--burgundy)}
+  a{color:var(--spark)}
   .wrap{max-width:880px;margin:0 auto;padding:0 24px}
   .topstrip{border-bottom:1px solid var(--line)}
   .topstrip-inner{
     max-width:880px;margin:0 auto;padding:14px 24px;
     display:flex;justify-content:space-between;align-items:center;gap:16px;
-    font-size:14px;color:var(--taupe);
+    font-family:'Roboto Mono',monospace;font-size:13px;color:var(--muted);
   }
-  .topstrip a{color:var(--taupe);text-decoration:none}
-  .topstrip a:hover{color:var(--burgundy);text-decoration:underline;text-underline-offset:3px}
+  .topstrip .brand{display:flex;align-items:center;gap:10px}
+  .topstrip .brand img{width:28px;height:28px;display:block}
+  .topstrip a{color:var(--muted);text-decoration:none}
+  .topstrip a:hover{color:var(--spark);text-decoration:underline;text-underline-offset:3px}
   header{padding:72px 0 8px}
   .eyebrow{
-    font-size:13px;font-weight:700;letter-spacing:.14em;
-    color:var(--burgundy);margin:0 0 20px;text-transform:uppercase;
+    font-family:'Roboto Mono',monospace;
+    font-size:12.5px;font-weight:500;letter-spacing:.16em;
+    color:var(--muted);margin:0 0 20px;text-transform:uppercase;
   }
   h1{font-size:46px;font-weight:700;letter-spacing:-.01em;max-width:16em}
-  .standfirst{font-size:21px;line-height:1.55;color:var(--taupe);max-width:34em;margin:24px 0 0}
-  .byline{font-size:15px;color:var(--taupe);margin:28px 0 0}
-  .byline strong{color:var(--ink);font-weight:500}
+  .standfirst{font-size:21px;line-height:1.55;color:var(--muted);max-width:34em;margin:24px 0 0}
+  .byline{font-size:15px;color:var(--muted);margin:28px 0 0}
+  .byline strong{color:var(--ink);font-weight:600}
   section{padding:44px 0 8px}
-  h2{font-size:28px;font-weight:700;color:var(--burgundy);margin:0 0 18px}
+  h2{font-size:28px;font-weight:700;margin:0 0 18px}
   p{margin:0 0 18px;max-width:38em}
   .band{
-    background:var(--burgundy-deep);
-    color:var(--band-text);
+    background:var(--tint);
+    color:var(--ink);
     margin:52px 0 8px;
     padding:48px 0;
   }
   .band .label{
-    font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;
-    color:var(--band-muted);margin:0 0 16px;
+    font-family:'Roboto Mono',monospace;
+    font-size:12.5px;font-weight:500;letter-spacing:.16em;text-transform:uppercase;
+    color:var(--ink);opacity:.6;margin:0 0 16px;
   }
   .band .insight{
-    font-size:27px;line-height:1.4;font-weight:500;max-width:24em;margin:0;
+    font-size:27px;line-height:1.4;font-weight:600;max-width:24em;margin:0;
   }
   .steps{list-style:none;margin:8px 0 0;padding:0;counter-reset:step}
   .steps li{
@@ -99,9 +98,9 @@
     content:counter(step);
     position:absolute;left:0;top:20px;
     width:40px;height:40px;border-radius:50%;
-    border:1.5px solid var(--burgundy);color:var(--burgundy);
+    background:var(--signal);color:#11110F;
     display:flex;align-items:center;justify-content:center;
-    font-weight:700;font-size:17px;
+    font-family:'Roboto Mono',monospace;font-weight:700;font-size:16px;
   }
   .steps li:first-child::before{top:4px}
   .steps h3{font-size:20px;font-weight:700;margin:0 0 8px}
@@ -116,7 +115,8 @@
     border-radius:10px;background:#000;display:block;
   }
   .films figcaption{
-    font-size:14.5px;color:var(--taupe);margin-top:10px;text-align:center;
+    font-family:'Roboto Mono',monospace;
+    font-size:13px;color:var(--muted);margin-top:10px;text-align:center;
   }
   .gallery{
     display:grid;grid-template-columns:1fr 1fr;gap:22px;
@@ -128,9 +128,9 @@
     border:1px solid var(--line);
   }
   .gallery figcaption{
-    font-size:14.5px;color:var(--taupe);margin-top:10px;
+    font-size:14.5px;color:var(--muted);margin-top:10px;
   }
-  .gallery figcaption strong{color:var(--ink);font-weight:500}
+  .gallery figcaption strong{color:var(--ink);font-weight:600}
   @media (max-width:640px){
     .films{grid-template-columns:1fr;max-width:300px;margin-left:auto;margin-right:auto}
     .gallery{grid-template-columns:1fr}
@@ -143,14 +143,14 @@
   }
   .cta p{font-size:19px}
   .button{
-    display:inline-block;background:var(--burgundy);color:#FAF5EF;
-    text-decoration:none;font-weight:500;font-size:17px;
-    padding:14px 26px;border-radius:8px;margin-top:6px;
+    display:inline-block;background:var(--signal);color:#11110F;
+    text-decoration:none;font-family:'Roboto Mono',monospace;font-weight:700;font-size:15.5px;
+    padding:14px 26px;border-radius:999px;margin-top:6px;
   }
-  .button:hover{background:var(--burgundy-deep)}
+  .button:hover{filter:brightness(.96)}
   footer{
     margin-top:64px;border-top:1px solid var(--line);
-    padding:32px 0 56px;font-size:15px;color:var(--taupe);
+    padding:32px 0 56px;font-size:15px;color:var(--muted);
   }
   footer p{margin:0 0 8px}
 </style>
@@ -159,7 +159,7 @@
 
 <div class="topstrip">
   <div class="topstrip-inner">
-    <span>JJ James · Case study</span>
+    <span class="brand"><img src="../../assets/jj-logo.png" alt="JJ James logo" />JJ James · Case study</span>
     <a href="../">All pitch pages</a>
   </div>
 </div>

@@ -3,40 +3,103 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="../assets/jj-logo.png" />
 <title>Pitch Pages — JJ James</title>
+<meta name="description" content="Decks, rebuilt as web pages. One link, tap to play, nothing to download. By JJ James, Creative Growth Engineer (consulting)." />
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&family=Roboto+Mono:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
-  body { margin:0; background:#FAF5EF; color:#332B24; font-family:Georgia, 'Times New Roman', serif; }
-  .wrap { max-width:720px; margin:0 auto; padding:64px 24px 80px; }
-  h1 { color:#781D2B; font-size:40px; margin:0 0 12px; }
-  .sub { color:#6B5D4F; font-size:18px; line-height:1.5; margin:0 0 48px; }
-  .card { display:block; text-decoration:none; color:inherit; border:1px solid #E3D9CC; border-left:6px solid #781D2B; background:#FFFDF9; padding:24px 28px; margin:0 0 20px; }
-  .card:hover { background:#FFFFFF; }
-  .card h2 { color:#781D2B; font-size:24px; margin:0 0 8px; }
-  .card p { margin:0; color:#6B5D4F; font-size:16px; line-height:1.5; }
-  .foot { margin-top:56px; color:#6B5D4F; font-size:14px; }
+  :root{
+    --paper:#F7F7F3;
+    --ink:#11110F;
+    --muted:#6E6A5E;
+    --signal:#F5CF30;
+    --spark:#D63A12;
+    --line:#E3DFD2;
+    --tint-case:#F4ECCE;
+    --tint-deck:#CAE2F7;
+    --tint-idea:#D9BFDC;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --paper:#11110F;
+      --ink:#F5F5EF;
+      --muted:#A8A294;
+      --spark:#FF7A52;
+      --line:#33302A;
+      --tint-case:#2A2517;
+      --tint-deck:#1D2733;
+      --tint-idea:#2A2130;
+    }
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0;background:var(--paper);color:var(--ink);
+    font-family:'Quicksand',-apple-system,'Segoe UI',Arial,sans-serif;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:720px;margin:0 auto;padding:64px 24px 88px}
+  .brand{display:flex;align-items:center;gap:12px;margin:0 0 56px}
+  .brand img{width:40px;height:40px;display:block}
+  .brand span{font-family:'Roboto Mono',monospace;font-size:13px;letter-spacing:.18em;font-weight:500}
+  .eyebrow{
+    font-family:'Roboto Mono',monospace;font-size:12px;letter-spacing:.18em;
+    text-transform:uppercase;color:var(--muted);margin:0 0 16px;
+  }
+  h1{font-size:42px;font-weight:700;line-height:1.15;margin:0 0 14px;text-wrap:balance}
+  .sub{color:var(--muted);font-size:18.5px;line-height:1.55;margin:0 0 52px;max-width:32em}
+  .card{
+    display:block;text-decoration:none;color:inherit;
+    border-radius:14px;padding:26px 28px;margin:0 0 18px;
+  }
+  .card .kind{
+    font-family:'Roboto Mono',monospace;font-size:11px;letter-spacing:.16em;
+    text-transform:uppercase;color:var(--muted);margin:0 0 10px;
+  }
+  .card h2{font-size:23px;font-weight:700;margin:0 0 8px;line-height:1.25}
+  .card p{margin:0;color:var(--ink);opacity:.78;font-size:16px;line-height:1.55}
+  .case{background:var(--tint-case)}
+  .deck{background:var(--tint-deck)}
+  .idea{background:var(--tint-idea)}
+  .foot{
+    margin-top:60px;color:var(--muted);font-size:13.5px;line-height:1.7;
+    font-family:'Roboto Mono',monospace;
+  }
+  @media (max-width:560px){ h1{font-size:34px} .wrap{padding-top:48px} }
 </style>
 </head>
 <body>
 <div class="wrap">
-  <h1>Pitch Pages</h1>
-  <p class="sub">Decks, rebuilt as web pages. One link, tap to play, nothing to download.</p>
-  <a class="card" href="cb-case-study/">
+  <div class="brand">
+    <img src="../assets/jj-logo.png" alt="JJ James logo" />
+    <span>JJ JAMES</span>
+  </div>
+  <p class="eyebrow">Pitch pages</p>
+  <h1>Decks, rebuilt as web&nbsp;pages</h1>
+  <p class="sub">One link, tap to play, nothing to&nbsp;download.</p>
+
+  <a class="card case" href="cb-case-study/">
+    <p class="kind">Case study</p>
     <h2>Culinary Backstreets — a case study</h2>
     <p>Turning traveler insights into ads: a broad brief became a campaign idea and creative a client can review and test. November 2026</p>
   </a>
-  <a class="card" href="cb-style-deck/">
+  <a class="card deck" href="cb-style-deck/">
+    <p class="kind">Style deck</p>
     <h2>Culinary Backstreets — a visual style exploration</h2>
     <p>Ads judged, one script in six looks, and a template that repeats. Prepared for Ansel Mullins · November 2026</p>
   </a>
-  <a class="card" href="the-master-it-cant-imagine/">
-    <h2>Growth Idea 01 — The Master It Can't Imagine</h2>
+  <a class="card idea" href="the-master-it-cant-imagine/">
+    <p class="kind">Growth idea 01</p>
+    <h2>The Master It Can't Imagine</h2>
     <p>From the CB deck: AI draws the tourist cliché; the real master is the proof. One of two ideas given to Culinary Backstreets free.</p>
   </a>
-  <a class="card" href="the-empty-chair/">
-    <h2>Growth Idea 02 — The Empty Chair</h2>
+  <a class="card idea" href="the-empty-chair/">
+    <p class="kind">Growth idea 02</p>
+    <h2>The Empty Chair</h2>
     <p>From the CB deck: every booking carries one seat to give away. The second free idea.</p>
   </a>
-  <p class="foot">JJ James — Creative Growth Engineer (consulting) · More pages land here as they're made.</p>
+
+  <p class="foot">JJ James — Creative Growth Engineer (consulting)<br />More pages land here as they're made.</p>
 </div>
 </body>
 </html>

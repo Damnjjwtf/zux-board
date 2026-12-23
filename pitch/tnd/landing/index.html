@@ -113,6 +113,11 @@ input::placeholder{color:#66768a}
 form .btn{margin-top:8px}
 .foot{padding-top:40px;padding-bottom:52px;display:grid;gap:22px;color:var(--slate);line-height:1.65}
 .foot b{color:var(--navy)}
+/* Licensing proof */
+.verify{padding-top:26px;text-align:center;font-weight:700;font-size:18px;line-height:1.35;text-wrap:balance}
+.proof .verify+ul{padding-top:14px}
+.lic{text-align:center;color:#c5d3e2;font-size:15px;line-height:1.55;text-wrap:balance}
+.lic span,.legal span{display:inline-block}
 
 @media(min-width:560px){
   :root{--gutter:32px}
@@ -120,6 +125,7 @@ form .btn{margin-top:8px}
   .act{flex-flow:row wrap;align-items:center;justify-content:center;gap:16px 32px}
   .act .call{font-size:28px}
   .proof ul{grid-template-columns:1fr 1fr;gap:14px 40px}
+  .proof li:last-child,.lic,.legal{grid-column:1/-1}
 }
 @media(min-width:860px){
   :root{--gutter:40px;--section:112px}
@@ -134,7 +140,7 @@ form .btn{margin-top:8px}
   .act{margin-top:36px}
   .play{top:50%}
   .film{grid-column:2;grid-row:1/4;align-self:start;margin:0;max-width:none}
-  .proof ul{grid-template-columns:repeat(4,auto);justify-content:space-between;padding-top:28px;padding-bottom:28px}
+  .proof ul{display:flex;flex-wrap:wrap;justify-content:center;gap:12px 40px;padding-top:28px;padding-bottom:28px}
   .rows{max-width:940px;margin-left:auto;margin-right:auto}
   .item{display:grid;grid-template-columns:minmax(0,11fr) minmax(0,14fr);column-gap:28px;padding:24px 0}
   .item p{margin-top:1px}
@@ -148,7 +154,7 @@ form .btn{margin-top:8px}
   .ask .wrap{gap:48px}
   form{width:100%;max-width:760px;margin:0 auto;grid-template-columns:1fr 1fr;gap:22px 24px}
   form label:nth-of-type(5),form .btn{grid-column:1/-1}
-  .foot{grid-template-columns:auto auto;justify-content:space-between}
+  .foot{grid-template-columns:minmax(0,1fr) auto}
 }
 @media(min-width:860px) and (max-height:820px){
   .hero{padding-top:26px;padding-bottom:26px}
@@ -157,6 +163,7 @@ form .btn{margin-top:8px}
   .strap{margin-top:24px}
   .act{margin-top:28px}
 }
+@media(min-width:1180px){.proof ul{justify-content:space-between;gap:12px 24px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 <script type="application/ld+json">
@@ -185,7 +192,7 @@ form .btn{margin-top:8px}
   </div>
 </div>
 
-<div class="proof"><ul class="wrap"><li>Satisfaction Guaranteed</li><li>Warranties Available</li><li>Itemized Proposals</li><li>Licensed and Fully Insured</li></ul></div>
+<div class="proof"><p class="wrap verify">Licensed, insured, and easy to&nbsp;verify.</p><ul class="wrap"><li>Satisfaction Guaranteed</li><li>Warranties Available</li><li>Itemized Proposals</li><li>Licensed and Fully Insured</li><li>Chicago GC License TGC013720, Class&nbsp;D</li></ul></div>
 
 <main class="wrap">
 <section class="sec">
@@ -261,6 +268,7 @@ form .btn{margin-top:8px}
       <label>Timeline<select><option>Ready now</option><option>1 to 3 months</option><option>3 to 6 months</option><option>Planning ahead</option></select></label>
       <label>Phone<input type="tel" placeholder="Best number for Tony to call"></label>
       <button class="btn" type="button">Request my estimate</button>
+      <p class="lic"><span>Licensed Chicago general contractor,</span> <span>Class&nbsp;D, TGC013720.</span> <span>Itemized proposal before work&nbsp;begins.</span></p>
     </form>
   </div>
 </section>
@@ -268,6 +276,7 @@ form .btn{margin-top:8px}
 <footer class="wrap foot">
   <div><b>T-N-D Construction, LLC</b><br>5131 S Greenwood Ave Unit 2, Chicago, IL&nbsp;60615</div>
   <div>Instagram @tndconst<br>Chicago and surrounding areas</div>
+  <p class="legal"><span>T-N-D Construction, LLC&nbsp;·</span> <span>Chicago General Contractor License&nbsp;TGC013720&nbsp;(Class&nbsp;D)&nbsp;·</span> <span>Evanston License 26LICC-0030&nbsp;·</span> <span>Licensed and fully insured.</span></p>
 </footer>
 
 <script>
